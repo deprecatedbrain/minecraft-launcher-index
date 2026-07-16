@@ -13,11 +13,11 @@ If you're going to fork it and modify the readme, I'd recommend using [this](htt
 Launchers designed for flexibility and customization. They support adding mods, resource packs, modloaders (like Forge, Fabric, or Quilt), and managing multiple game instances.
 | Project | Description | Language |
 |---|---|---|
-| [Modrinth](https://modrinth.com/app) | A unique, open source launcher that allows you to play your favorite mods, and keep them up to date, all in one neat little package. | Closed-Source |
+| [Modrinth](https://modrinth.com/app) | A unique, open source launcher that allows you to play your favorite mods, and keep them up to date, all in one neat little package. | Rust, Vue.js |
 | [CurseForge](https://www.curseforge.com/download/app) | Download and manage your addons, CC and mods with the CurseForge app! | Closed-Source |
 | [Prism Launcher](https://prismlauncher.org) | An open source Minecraft launcher with the ability to manage multiple instances, accounts and mods. Focused on user freedom and free redistributability. | C++ |
 | [SKlauncher](https://skmedix.pl/) | SKlauncher is a launcher that offers seamless integration of Fabric, Forge, NeoForge and Quilt modloaders, enabling you to effortlessly customize your Minecraft experience. | Closed-Source |
-| [X Minecraft Launcher](https://xmcl.app) | An Open Source Minecraft Launcher with Modern UX. Provide a Disk Efficient way to manage all your Mods! | TypeScript / Vue (Electron) |
+| [X Minecraft Launcher](https://xmcl.app) | An Open Source Minecraft Launcher with Modern UX. Provide a Disk Efficient way to manage all your Mods! | TypeScript / Vue.js (Electron) |
 | [OLauncher](https://github.com/olauncher/olauncher) | A modified version of the old Minecraft Launcher supporting Microsoft authentication and more. | Closed-Source / Shell [^1] |
 
 ## PVP/Performance-focused Launchers
